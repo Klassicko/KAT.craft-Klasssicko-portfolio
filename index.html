@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KAT.CRAFT / KLASSICKO</title>
+<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap">
+<style>
+
+:root{--bg:#0B1D35;--panel:#142D4C;--accent:#91B6DA;--text:#E4F1FF;--border:#91B6DA40;--mono:'Space Mono',monospace}
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden}body{color:var(--text);font-family:'Space Grotesk',sans-serif;background-color:var(--bg);background-image:linear-gradient(#91B6DA20 1px,transparent 1px),linear-gradient(90deg,#91B6DA20 1px,transparent 1px),linear-gradient(#91B6DA08 1px,transparent 1px),linear-gradient(90deg,#91B6DA08 1px,transparent 1px);background-size:100px 100px,100px 100px,20px 20px,20px 20px}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer}h1,h2{font-family:Anton,'Arial Narrow',sans-serif;font-weight:400;margin:0}.shell{height:100vh;height:100dvh;display:grid;grid-template-rows:auto minmax(0,1fr) auto;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}header,footer{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:clamp(8px,2vh,20px) 5%;border-bottom:1px solid var(--border)}header h1{font-size:clamp(18px,3vw,30px)}header h1 span{font:10px var(--mono);color:var(--accent);white-space:nowrap}.label,footer{font:clamp(8px,1vw,11px) var(--mono);color:var(--accent);letter-spacing:.06em}footer{border-bottom:0;border-top:1px solid var(--border)}main{min-height:0;position:relative;display:grid;place-items:center;overflow:hidden}.map{position:relative;width:min(94%,1100px);height:94%;container-type:size;isolation:isolate}.central{position:absolute;left:50%;top:43%;width:46%;height:70%;transform:translate(-50%,-50%);z-index:1;display:grid;place-items:center}model-viewer{width:100%;height:100%;background:transparent;--poster-color:transparent;touch-action:none}.status{position:absolute;bottom:3%;text-align:center;pointer-events:none}.node{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);width:clamp(65px, min(15cqw,23cqh),180px);aspect-ratio:1;border:1px solid var(--accent);border-radius:50%;background:#142D4C88;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;text-align:center;padding:8px;z-index:3;transition:background .25s,box-shadow .25s,transform .25s}.node strong{font-family:Anton,'Arial Narrow',sans-serif;font-size:clamp(12px,min(2.6cqw,3.8cqh),28px);font-weight:400;line-height:1.15}.node small{font:clamp(7px,1cqw,10px) var(--mono);color:var(--accent)}.node::after{content:'';position:absolute;inset:-7px;border:1px dashed var(--accent);border-radius:50%;opacity:0;transition:opacity .25s;pointer-events:none}.node:hover,.node:focus-visible{background:var(--panel);box-shadow:0 0 30px #91B6DA35;transform:translate(-50%,-50%) scale(1.05);outline:none}.node:hover::after,.node:focus-visible::after{opacity:1}.wires{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}.wire{fill:none;stroke:var(--accent);stroke-width:1;vector-effect:non-scaling-stroke;stroke-dasharray:5 6;opacity:0;transition:opacity .25s}.map[data-active="print"] .print,.map[data-active="sculpt"] .sculpt,.map[data-active="logo"] .logo,.map[data-active="about"] .about,.map[data-active="contact"] .contact{opacity:.65}.print{--x:15%;--y:45%}.sculpt{--x:30%;--y:80%}.logo{--x:70%;--y:80%}.about{--x:85%;--y:30%}.contact{--x:87%;--y:65%}.tagline{position:absolute;top:3%;left:50%;transform:translateX(-50%);white-space:nowrap;pointer-events:none;text-align:center}.tagline span{display:block;margin-top:5px;font:clamp(15px,3cqw,30px) Anton,sans-serif;color:var(--text)}dialog{width:min(90vw,540px);max-height:85dvh;overflow:auto;background:var(--panel);color:var(--text);border:1px solid var(--accent);padding:clamp(18px,4vw,36px);box-shadow:0 0 50px #0006}dialog::backdrop{background:#071526d9;backdrop-filter:blur(5px)}dialog h2{font-size:clamp(32px,6vw,48px);margin:14px 0}dialog p{line-height:1.7;color:var(--text)}.close{float:right;border:1px solid var(--border);background:transparent;padding:8px 12px}.instagram{display:block;padding:14px;border:1px solid var(--accent);margin-top:20px;font:12px var(--mono)}.instagram:hover,.close:hover{background:var(--accent);color:var(--bg)}
+@media(max-width:600px) and (orientation:portrait){.map{width:96%;height:96%}.central{top:43%;width:85%;height:39%}.node{width:clamp(66px,min(28cqw,18cqh),130px)}.node strong{font-size:clamp(12px,4cqw,21px)}.node small{font-size:8px}.print{--x:19%;--y:19%}.about{--x:81%;--y:19%}.sculpt{--x:18%;--y:77%}.logo{--x:50%;--y:85%}.contact{--x:82%;--y:77%}.tagline{top:1%}.tagline span{font-size:18px}.wires{display:none}header .label,footer span:last-child{display:none}}
+@media(max-height:400px) and (orientation:landscape){header,footer{padding:5px 4%}.tagline span{font-size:14px}.node{width:clamp(52px,23cqh,110px)}.node strong{font-size:clamp(10px,4cqh,18px)}.node small{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+/* Display typography — Anton for all prominent headings and navigation. */
+header h1, .tagline span, .node strong, dialog h2 {
+    font-family: 'Anton', 'Impact', 'Arial Narrow', sans-serif;
+    font-weight: 400;
+    letter-spacing: .015em;
+    font-synthesis: none;
+}
+header h1 span { font-family: var(--mono); }
+.node strong { line-height: 1.12; }
+/* Blueprint navigation icons */
+.node { gap: clamp(3px, 1cqh, 9px); padding: 8px; }
+.node-icon { width: 43%; height: auto; aspect-ratio: 1; flex: 0 0 auto; color: var(--accent); transition: color .25s, transform .25s; }
+.node strong { font-size: clamp(9px, min(1.65cqw, 2.45cqh), 17px); line-height: 1.12; }
+.node:hover .node-icon, .node:focus-visible .node-icon { color: var(--text); transform: translateY(-2px); }
+@media(max-width:600px) and (orientation:portrait) { .node strong { font-size: clamp(9px, 2.8cqw, 14px); } }
+@media(max-height:400px) and (orientation:landscape) { .node { gap: 2px; padding: 4px; } .node-icon { width: 35%; } .node strong { font-size: clamp(8px, 3cqh, 12px); } }
+
+/* Custom animated blueprint symbols */
+.node-icon g,.node-icon path { transform-box: view-box; transform-origin: center; }
+.print-layer { opacity:0; }
+.sculpt-sweep,.about-scan { opacity:0; }
+.node:is(:hover,:focus-visible,:active) .print-head { animation: printPass 1.5s ease-in-out infinite; }
+.node:is(:hover,:focus-visible,:active) .print-layer { animation: layerPulse 1.5s ease-in-out infinite; }
+.node:is(:hover,:focus-visible,:active) .sculpt-bust { animation: sculptTurn 2.2s ease-in-out infinite; }
+.node:is(:hover,:focus-visible,:active) .sculpt-sweep { animation: scanPass 1.8s linear infinite; }
+.node:is(:hover,:focus-visible,:active) .logo-curve { stroke-dasharray:30; animation: curveDraw 1.8s ease-in-out infinite; }
+.node:is(:hover,:focus-visible,:active) .logo-nib { animation: nibMove 1.8s ease-in-out infinite; }
+.node:is(:hover,:focus-visible,:active) .about-scan { animation: scanPass 1.8s linear infinite; }
+.node:is(:hover,:focus-visible,:active) .contact-dish { animation: dishMove 1.8s ease-in-out infinite; }
+.node:is(:hover,:focus-visible,:active) .contact-wave { animation: signalPulse 1.1s ease-in-out infinite; }
+@keyframes printPass { 0%,100%{transform:translateX(-2px)} 50%{transform:translateX(2px)} }
+@keyframes layerPulse { 0%,100%{opacity:0} 50%{opacity:1} }
+@keyframes sculptTurn { 0%,100%{transform:scaleX(1)} 50%{transform:scaleX(.74) skewY(-5deg)} }
+@keyframes scanPass { 0%{opacity:0;transform:translateY(-2px)} 15%,80%{opacity:.8} 100%{opacity:0;transform:translateY(12px)} }
+@keyframes curveDraw { 0%{stroke-dashoffset:30} 65%,100%{stroke-dashoffset:0} }
+@keyframes nibMove { 0%,100%{transform:translate(-3px,-2px) rotate(-8deg)} 50%{transform:translate(3px,-2px) rotate(8deg)} }
+@keyframes dishMove { 0%,100%{transform:rotate(-7deg)} 50%{transform:rotate(7deg)} }
+@keyframes signalPulse { 0%,100%{opacity:.3} 50%{opacity:1} }
+@media (prefers-reduced-motion: reduce) { .node-icon, .node-icon * { animation:none!important; transition:none!important; } }
+</style>
+</head>
+<body><div class="shell">
+<header><h1>KAT.CRAFT <span>/ KLASSICKO</span></h1><span class="label">INDEPENDENT DIGITAL CREATION</span></header>
+<main id="archive"><div class="map" id="map">
+<div class="tagline label">01 / CREATIVE DIRECTORY<span>FROM THOUGHT TO FORM.</span></div>
+<svg class="wires" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true"><path class="wire print" d="M500 430H320L150 450"/><path class="wire sculpt" d="M500 430V650L300 800"/><path class="wire logo" d="M500 430V650L700 800"/><path class="wire about" d="M500 430H650L850 300"/><path class="wire contact" d="M500 430H660L870 650"/></svg>
+<div class="central"><model-viewer id="brand" src="Logo.glb" alt="KAT.CRAFT interactive 3D logo" orientation="0deg 10deg 0deg" auto-rotate auto-rotate-delay="0" rotation-per-second="20deg" camera-controls disable-zoom disable-pan interaction-prompt="none" shadow-intensity="0" environment-image="neutral" exposure="1.2" loading="eager"></model-viewer><span id="status" class="status label" role="status">LOADING 3D LOGO...</span></div>
+<a class="node print" data-node="print" href="archive/3d-printing.html"><svg class="node-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="16" rx="1"/><path d="M5.5 18.5V5.5h13v13M5.5 8h13"/><g class="print-head"><path d="M12 5.5V8"/><rect x="10" y="8" width="4" height="2.5" rx=".4"/><path d="m11 10.5 1 2 1-2"/></g><path d="M7 16h10M9 16v-2l3-1.5 3 1.5v2M9 14l3 1.5 3-1.5M12 15.5v.5"/><path class="print-layer" d="M9 15h6"/><rect x="2.5" y="18.5" width="19" height="3" rx=".6"/><path d="M16 20h2.5M5 21.5V23M19 21.5V23"/></svg><strong>FREE<br>3D PRINT</strong></a>
+<a class="node sculpt" data-node="sculpt" href="archive/sculptures.html"><svg class="node-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g class="sculpt-bust"><path d="M7 10V6l3-3h4l3 3v4l-2 4-2 1v3h-2v-3l-2-1zM7 8l5-2 5 2M8 11l3 1m5-1-3 1M11 14h2M12 6v5"/><path d="M10 16 5 19v2h14v-2l-5-3"/></g><path d="M4 23h16"/><g class="sculpt-sweep"><path d="M3 5v8m-1-4h2M21 5v8m-1-4h2" stroke-width=".8"/><path d="M3 9h18" stroke-dasharray="1 2" stroke-width=".7"/></g></svg><strong>PORTFOLIO<br>SCULP</strong></a>
+<a class="node logo" data-node="logo" href="archive/logo-design.html"><svg class="node-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4z" stroke-dasharray="1 2" stroke-width=".7"/><path class="logo-curve" d="M5 17C5 5 19 5 19 17"/><path d="M5 8h14M5 8v9m14-9v9" stroke-width=".7"/><g class="logo-handles"><rect x="3.8" y="6.8" width="2.4" height="2.4"/><rect x="17.8" y="6.8" width="2.4" height="2.4"/><rect x="3.8" y="15.8" width="2.4" height="2.4"/><rect x="17.8" y="15.8" width="2.4" height="2.4"/></g><g class="logo-nib"><path d="m12 10 3 5-3 5-3-5zM12 14v3"/><circle cx="12" cy="14" r=".5"/></g></svg><strong>LOGO<br>DESIGN</strong></a>
+<button class="node about" data-node="about" data-dialog="aboutDialog" type="button"><svg class="node-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V3h4m10 0h4v4M3 17v4h4m10 0h4v-4"/><path d="M6 17c0-3 2-4 6-4s6 1 6 4v2H6z"/><circle cx="12" cy="8" r="3"/><g class="about-scan"><path d="M2 5h20" stroke-width=".9"/><path d="M2 4v2m20-2v2"/></g></svg><strong>ABOUT</strong></button>
+<button class="node contact" data-node="contact" data-dialog="contactDialog" type="button"><svg class="node-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g class="contact-dish"><path d="M5 5a12 12 0 0 0 14 14L5 5zM12 12l5-5"/><circle cx="18" cy="6" r="1.2"/><path d="M10 17l-3 5h10l-3-4"/></g><g class="contact-wave"><path d="M14 2a8 8 0 0 1 8 8M17 2a5 5 0 0 1 5 5"/></g></svg><strong>CONTACT</strong></button>
+</div></main>
+<footer><span>KAT.CRAFT / KLASSICKO © 2026</span><span>360° / INTERACTIVE IDENTITY</span></footer>
+</div>
+<dialog id="aboutDialog" aria-labelledby="aboutTitle"><button class="close" type="button" aria-label="Close about">×</button><div class="label">INFORMATION / 01</div><h2 id="aboutTitle">ABOUT.</h2><p>KAT.CRAFT is an independent creative identity focused on digital sculpting, 3D modeling, object design and experimental visual concepts. Exploring the connection between digital creation and physical objects.</p><div class="label">DIGITAL SCULPTING / OBJECT DESIGN<br>3D PRINT DESIGN / LOGO DESIGN</div></dialog>
+<dialog id="contactDialog" aria-labelledby="contactTitle"><button class="close" type="button" aria-label="Close contact">×</button><div class="label">CONNECTION / 02</div><h2 id="contactTitle">CONTACT.</h2><p>Available for creative collaborations, custom 3D projects and design opportunities.</p><a class="instagram" href="https://www.instagram.com/klassicko/" target="_blank" rel="noopener noreferrer">INSTAGRAM / @KLASSICKO ↗</a></dialog>
+<script>
+const map=document.getElementById('map');
+const brand=document.getElementById('brand');
+const status=document.getElementById('status');
+brand.addEventListener('load',()=>{status.textContent='';});
+brand.addEventListener('error',()=>{status.textContent='3D LOGO COULD NOT BE LOADED';});
+if(brand.loaded)status.textContent='';
+setTimeout(()=>{if(!customElements.get('model-viewer'))status.textContent='3D VIEWER UNAVAILABLE';},12000);
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)brand.removeAttribute('auto-rotate');
+document.querySelectorAll('[data-node]').forEach(node=>{const activate=()=>map.dataset.active=node.dataset.node;const clear=()=>{if(map.dataset.active===node.dataset.node)delete map.dataset.active;};node.addEventListener('pointerenter',activate);node.addEventListener('pointerleave',clear);node.addEventListener('focus',activate);node.addEventListener('blur',clear);});
+document.querySelectorAll('[data-dialog]').forEach(button=>button.addEventListener('click',()=>document.getElementById(button.dataset.dialog).showModal()));
+document.querySelectorAll('dialog').forEach(dialog=>{dialog.querySelector('.close').addEventListener('click',()=>dialog.close());dialog.addEventListener('click',event=>{if(event.target===dialog){const r=dialog.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)dialog.close();}});});
+</script></body></html>
